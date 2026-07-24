@@ -1,3 +1,5 @@
+import Image from "next/image"
+
 const columns = [
   {
     heading: "Služby",
@@ -19,10 +21,14 @@ export function SiteFooter() {
       <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
         <div className="grid grid-cols-2 gap-10 md:grid-cols-4 lg:grid-cols-5">
           <div className="col-span-2 lg:col-span-2">
-            <a href="#" className="flex items-center gap-2">
-              <span className="flex size-8 items-center justify-center rounded-lg bg-accent text-sm font-bold text-accent-foreground">
-                R
-              </span>
+            <a href="#" className="flex items-center gap-2.5">
+              <Image
+                src="/images/rentalma-logo.png"
+                alt="Rentalma"
+                width={24}
+                height={28}
+                className="h-7 w-auto object-contain brightness-0 invert"
+              />
               <span className="text-lg font-bold tracking-tight">Rentalma</span>
             </a>
             <p className="mt-5 max-w-xs text-pretty text-sm leading-relaxed text-background/70">

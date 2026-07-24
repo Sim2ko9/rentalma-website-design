@@ -12,6 +12,10 @@ export const metadata: Metadata = {
   title: 'Rentalma, Kompletná správa nehnuteľností bez starostí',
   description:
     'Vlastníte nehnuteľnosť? Nechajte správu na profesionálov a užívajte si čas s tými, na ktorých záleží.',
+  icons: {
+    icon: '/images/rentalma-logo.png',
+    apple: '/images/rentalma-logo.png',
+  },
 }
 
 export const viewport: Viewport = {

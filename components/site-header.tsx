@@ -1,6 +1,7 @@
 "use client"
 
 import { useState } from "react"
+import Image from "next/image"
 import { Menu, Phone, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
@@ -18,12 +19,17 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 border-b border-border/60 bg-background/90 backdrop-blur-md">
       <nav
         aria-label="Primary"
-        className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3 lg:px-8"
+        className="mx-auto flex max-w-7xl items-center justify-between px-6 py-1.5 lg:px-8"
       >
-        <a href="#" className="flex items-center gap-2">
-          <span className="flex size-8 items-center justify-center rounded-lg bg-accent text-sm font-bold text-accent-foreground">
-            R
-          </span>
+        <a href="#" className="flex items-center gap-2.5">
+          <Image
+            src="/images/rentalma-logo.png"
+            alt="Rentalma"
+            width={24}
+            height={28}
+            className="h-7 w-auto object-contain"
+            priority
+          />
           <span className="text-lg font-bold tracking-tight text-foreground">Rentalma</span>
         </a>
 

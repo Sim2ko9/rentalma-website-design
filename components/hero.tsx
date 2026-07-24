@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button"
 
 export function Hero() {
   return (
-    <section className="bg-background pb-12 pt-12 lg:pb-16 lg:pt-16">
+    <section className="bg-background pb-10 pt-5 lg:pb-12 lg:pt-7">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16">
           <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[2.5rem]">
@@ -35,7 +35,7 @@ export function Hero() {
                 variant="accent"
                 className="h-14 rounded-full px-8 text-base font-semibold"
               >
-                Bezplatné posúdenie nehnuteľnosti
+                Ponuka na mieru
                 <span className="ml-3 flex size-9 items-center justify-center rounded-full bg-foreground text-background">
                   <ArrowRight className="size-4" />
                 </span>
