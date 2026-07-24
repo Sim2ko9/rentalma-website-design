@@ -18,7 +18,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 border-b border-border/60 bg-background/90 backdrop-blur-md">
       <nav
         aria-label="Primary"
-        className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8"
+        className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3 lg:px-8"
       >
         <a href="#" className="flex items-center gap-2">
           <span className="flex size-8 items-center justify-center rounded-lg bg-accent text-sm font-bold text-accent-foreground">
@@ -81,6 +81,14 @@ export function SiteHeader() {
                 {link.label}
               </a>
             ))}
+            <a
+              href="tel:+421949091783"
+              onClick={() => setOpen(false)}
+              className="mt-2 flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm font-medium text-foreground/80 hover:bg-muted"
+            >
+              <Phone className="size-4" />
+              +421 949 091 783
+            </a>
             <Button
               render={<a href="#assessment" onClick={() => setOpen(false)} />}
               nativeButton={false}

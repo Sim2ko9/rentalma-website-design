@@ -3,20 +3,20 @@ import { Check } from "lucide-react"
 
 const benefits = [
   {
+    title: "Garantujeme kvalitný stav vášho bytu",
+    description: "Pravidelná údržba a kontrola zabezpečia, že vaša nehnuteľnosť zostane v top stave.",
+  },
+  {
+    title: "Zbavte sa rizík a starostí",
+    description: "Od zmlúv až po reklamácie, všetko riešime za vás, aby ste sa mohli sústrediť na to podstatné.",
+  },
+  {
+    title: "Neplatičov môžete pustiť z hlavy",
+    description: "Preverujeme nájomníkov a garantujeme výplaty, takže sa nemusíte obávať oneskorení.",
+  },
+  {
     title: "Garantované výplaty načas",
-    description: "Nájom je pripísaný v pevný deň každý mesiac — žiadne naháňanie, žiadne prekvapenia.",
-  },
-  {
-    title: "Prehľadný online prehľad",
-    description: "Platby, dokumenty, údržbu aj výkonnosť vidíte na jednom prehľadnom mieste.",
-  },
-  {
-    title: "Chránime vás pred kontaktom s nájomníkmi",
-    description: "Nepretržitá podpora nájomníkov znamená, že vy nikdy nedvíhate telefón o polnoci.",
-  },
-  {
-    title: "Preverená údržba a upratovanie",
-    description: "Dôveryhodní partneri udržiavajú vašu nehnuteľnosť bezchybnú a chránia jej dlhodobú hodnotu.",
+    description: "Nájom je pripísaný v pevný deň každý mesiac, žiadne naháňanie, žiadne prekvapenia.",
   },
 ]
 
@@ -42,7 +42,7 @@ export function OwnerValue() {
             Váš čas späť. Váš príjem chránený.
           </h2>
           <p className="mt-5 text-pretty text-lg leading-relaxed text-muted-foreground">
-            Vlastniť nájom by malo byť bez námahy. Preberáme prevádzku, ľudí aj papierovačky — takže
+            Vlastniť nájom by malo byť bez námahy. Preberáme prevádzku, ľudí aj papierovačky, takže
             vaša nehnuteľnosť ticho zarába, kým si užívate život.
           </p>
 

@@ -3,7 +3,7 @@ const steps = [
     number: "01",
     title: "Úvod a posúdenie",
     description:
-      "Posúdime vašu nehnuteľnosť, navrhneme stratégiu na maximalizáciu nájmu a spustíme vás v priebehu dní.",
+      "Posúdime vašu nehnuteľnosť, podpíšeme zmluvu a preberieme všetku administratívu.",
   },
   {
     number: "02",
@@ -19,7 +19,7 @@ const steps = [
   },
   {
     number: "04",
-    title: "Dostanete zaplatené, automaticky",
+    title: "Bezstarostné platby na účet",
     description:
       "Nájom pristane na vašom účte rovnaký deň každý mesiac, spolu s kompletným výkazom.",
   },

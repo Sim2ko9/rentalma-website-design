@@ -9,7 +9,7 @@ const geistSans = Geist({
 })
 
 export const metadata: Metadata = {
-  title: 'Rentalma — Kompletná správa nehnuteľností bez starostí',
+  title: 'Rentalma, Kompletná správa nehnuteľností bez starostí',
   description:
     'Vlastníte nehnuteľnosť? Nechajte správu na profesionálov a užívajte si čas s tými, na ktorých záleží.',
 }

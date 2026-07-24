@@ -26,7 +26,7 @@ export function SiteFooter() {
               <span className="text-lg font-bold tracking-tight">Rentalma</span>
             </a>
             <p className="mt-5 max-w-xs text-pretty text-sm leading-relaxed text-background/70">
-              Vlastníte nehnuteľnosť. O všetko ostatné sa postaráme my — nájomníkov, nájom, údržbu
+              Vlastníte nehnuteľnosť. O všetko ostatné sa postaráme my, nájomníkov, nájom, údržbu
               aj súlad s predpismi.
             </p>
           </div>

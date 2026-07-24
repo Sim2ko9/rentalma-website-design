@@ -7,10 +7,10 @@ const summary = [
 ]
 
 const activity = [
-  { label: "Nájom prijatý — Hlavná 14", meta: "Pripísané dnes", amount: "+2 850 €" },
-  { label: "Nájom prijatý — Javorová 8", meta: "Pripísané dnes", amount: "+3 100 €" },
-  { label: "Servis kúrenia — Hlavná 14", meta: "Dokončil preverený partner", amount: "-180 €" },
-  { label: "Nájom prijatý — Brezová 22", meta: "Pripísané dnes", amount: "+2 470 €" },
+  { label: "Nájom prijatý, Hlavná 14", meta: "Pripísané dnes", amount: "+2 850 €" },
+  { label: "Nájom prijatý, Javorová 8", meta: "Pripísané dnes", amount: "+3 100 €" },
+  { label: "Servis kúrenia, Hlavná 14", meta: "Dokončil preverený partner", amount: "-180 €" },
+  { label: "Nájom prijatý, Brezová 22", meta: "Pripísané dnes", amount: "+2 470 €" },
 ]
 
 const bars = [42, 58, 51, 66, 60, 74, 69, 82, 78, 88, 84, 92]
@@ -27,7 +27,7 @@ export function DashboardPreview() {
             Úplný prehľad, vždy na dosah
           </h2>
           <p className="mt-5 text-pretty text-lg leading-relaxed text-muted-foreground">
-            Každá výplata, dokument aj zákazka na jednom pokojnom mieste v reálnom čase — na
+            Každá výplata, dokument aj zákazka na jednom pokojnom mieste v reálnom čase, na
             akomkoľvek zariadení.
           </p>
         </div>

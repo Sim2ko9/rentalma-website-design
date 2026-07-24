@@ -4,12 +4,12 @@ import { Button } from "@/components/ui/button"
 
 export function Hero() {
   return (
-    <section className="bg-background pb-16 pt-28 lg:pb-24 lg:pt-32">
+    <section className="bg-background pb-12 pt-12 lg:pb-16 lg:pt-16">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16">
           <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[2.5rem]">
             <Image
-              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=900&q=80"
+              src="/hero-building.png"
               alt="Moderná budova spravovaná spoločnosťou Rentalma"
               fill
               priority
@@ -42,7 +42,7 @@ export function Hero() {
               </Button>
             </div>
 
-            <div className="mt-12 flex justify-center">
+            <div className="mt-12 flex justify-start">
               <div className="flex items-center gap-3">
                 <div className="relative size-16 overflow-hidden rounded-2xl">
                   <Image
