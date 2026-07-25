@@ -2,7 +2,7 @@
 
 import type React from "react"
 import { useState } from "react"
-import { ArrowRight, Check, Phone } from "lucide-react"
+import { ArrowRight, Calendar, Check, Phone } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 const inputClasses =
@@ -62,13 +62,24 @@ export function AssessmentCta() {
                 ponuku správy nehnuteľnosti na mieru, zadarmo a bez záväzkov.
               </p>
 
-              <a
-                href="tel:+421949091783"
-                className="mt-6 inline-flex items-center gap-2 text-base font-semibold text-foreground transition-opacity hover:opacity-80"
-              >
-                <Phone className="size-5 text-accent" />
-                +421 949 091 783
-              </a>
+              <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-6">
+                <a
+                  href="tel:+421949091783"
+                  className="inline-flex items-center gap-2 text-base font-semibold text-foreground transition-opacity hover:opacity-80"
+                >
+                  <Phone className="size-5 text-accent" />
+                  +421 949 091 783
+                </a>
+                <a
+                  href="https://calendly.com/kostka-smn/30min"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-base font-semibold text-foreground transition-opacity hover:opacity-80"
+                >
+                  <Calendar className="size-5 text-accent" />
+                  Rezervovať stretnutie
+                </a>
+              </div>
             </div>
 
             <div className="rounded-2xl border border-border bg-card p-6 lg:p-8">
